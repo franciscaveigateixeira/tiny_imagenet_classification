@@ -1,0 +1,67 @@
+{
+  "01_baseline": {
+    "experiment": "01_baseline",
+    "val_accuracy": 0.13054803083975827,
+    "val_macro_f1": 0.06875187085109612,
+    "val_top5": 0.3038132944363409,
+    "val_acc_unflagged": 0.14202931485058515,
+    "val_f1_unflagged": 0.07441911834657274,
+    "best_epoch": 6,
+    "epochs_run": 10,
+    "params": 2142472,
+    "minutes": 1.03,
+    "notes": "2-block CNN; no augmentation, no class weights"
+  },
+  "02_baseline_aug": {
+    "experiment": "02_baseline_aug",
+    "val_accuracy": 0.1572202542196291,
+    "val_macro_f1": 0.08843712171331733,
+    "val_top5": 0.3514273807043134,
+    "val_acc_unflagged": 0.1707760481763436,
+    "val_f1_unflagged": 0.09543580015844748,
+    "best_epoch": 23,
+    "epochs_run": 27,
+    "params": 2142472,
+    "minutes": 3.01,
+    "notes": "Baseline CNN + simple data augmentation"
+  },
+  "03_deeper_cnn": {
+    "experiment": "03_deeper_cnn",
+    "val_accuracy": 0.17649510314648886,
+    "val_macro_f1": 0.10562841197959727,
+    "val_top5": 0.38591373202750573,
+    "val_acc_unflagged": 0.1917963867742302,
+    "val_f1_unflagged": 0.11452504643700749,
+    "best_epoch": 40,
+    "epochs_run": 40,
+    "params": 507048,
+    "minutes": 7.14,
+    "notes": "4 Conv-BN blocks + GAP + augmentation"
+  },
+  "04a_cnn_hyperband": {
+    "experiment": "04a_cnn_hyperband",
+    "val_accuracy": 0.23140237549489476,
+    "val_macro_f1": 0.158267232261283,
+    "val_top5": 0.44946863929985414,
+    "val_acc_unflagged": 0.2521304397227588,
+    "val_f1_unflagged": 0.17326298552591304,
+    "best_epoch": 33,
+    "epochs_run": 37,
+    "params": 1292328,
+    "minutes": 12.54,
+    "notes": "tuned CNN: {'filters': '32-64-128-256', 'convs_per_block': 2, 'dense_units': 256, 'dropout': 0.30000000000000004, 'l1': 1e-05, 'l2': 1e-05, 'learning_rate': 0.0003977940362722692}"
+  },
+  "04b_cnn_random": {
+    "experiment": "04b_cnn_random",
+    "val_accuracy": 0.2433840383413211,
+    "val_macro_f1": 0.1841692422382203,
+    "val_top5": 0.4611377370285476,
+    "val_acc_unflagged": 0.2648562663333712,
+    "val_f1_unflagged": 0.200891869636666,
+    "best_epoch": 39,
+    "epochs_run": 40,
+    "params": 1919112,
+    "minutes": 14.42,
+    "notes": "tuned CNN: {'filters': '64-128-256-512', 'convs_per_block': 1, 'dense_units': 512, 'dropout': 0.1, 'l1': 0.0, 'l2': 0.0, 'learning_rate': 0.0004795034123488855}"
+  }
+}

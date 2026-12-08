@@ -1,0 +1,5 @@
+{
+  "train_set": "relabel_file_order",
+  "class_weights": false,
+  "label_smoothing": 0.0
+}

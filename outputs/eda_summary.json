@@ -1,0 +1,37 @@
+{
+  "n_raw": 60000,
+  "n_classes": 200,
+  "min_class_size": 108,
+  "max_class_size": 549,
+  "median_class_size": 273.5,
+  "mean_class_size": 300.0,
+  "imbalance_ratio": 5.083,
+  "n_exact_dup_images": 12,
+  "n_exact_dup_conflicting_groups": 6,
+  "n_noisy": 9000,
+  "n_blurry": 9040,
+  "n_gray_mode": 806,
+  "n_gray_rgb": 282,
+  "n_frame": 81,
+  "n_blank": 0,
+  "n_exposure_outlier": 4670,
+  "n_file_order_suspect": 4846,
+  "file_order_suspect_by_tier": {
+    "small": 0.2051,
+    "medium-low": 0.1133,
+    "medium-high": 0.0701,
+    "large": 0.0462
+  },
+  "n_clean_total": 59988,
+  "n_removed": 12,
+  "split_counts": {
+    "train": 38392,
+    "val": 9598,
+    "test": 11998
+  },
+  "degradation_counts": {
+    "clean": 41948,
+    "blurry": 9040,
+    "noisy": 9000
+  }
+}

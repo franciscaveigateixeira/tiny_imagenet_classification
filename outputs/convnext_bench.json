@@ -1,0 +1,26 @@
+{
+  "convnext_small": {
+    "batch_size": 64,
+    "compile_s": 36.9,
+    "bench_s": 5.86,
+    "est_full_epoch_s": 117.1,
+    "est_15ep_min": 29.29,
+    "est_15ep_usd_h100": 2.094
+  },
+  "convnext_base": {
+    "batch_size": 64,
+    "compile_s": 33.8,
+    "bench_s": 7.5,
+    "est_full_epoch_s": 149.9,
+    "est_15ep_min": 37.49,
+    "est_15ep_usd_h100": 2.68
+  },
+  "convnext_large": {
+    "batch_size": 32,
+    "compile_s": 36.6,
+    "bench_s": 12.93,
+    "est_full_epoch_s": 258.5,
+    "est_15ep_min": 64.62,
+    "est_15ep_usd_h100": 4.62
+  }
+}
