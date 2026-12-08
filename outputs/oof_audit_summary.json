@@ -1,0 +1,12 @@
+{
+  "elapsed_s": 53.2,
+  "n_train": 38392,
+  "oof_overall_acc_on_given": 0.7154,
+  "n_file_order_suspect_train": 3072,
+  "fo_suspect_oof_agrees_given": 0.0003,
+  "fo_suspect_oof_agrees_block": 0.7939,
+  "n_oof_only_suspect_train": 723,
+  "oof_only_share_of_train": 0.0188,
+  "total_flagged_train": 3795,
+  "total_flagged_share": 0.0988
+}

@@ -1,0 +1,19 @@
+{
+  "best_experiment": "12c_tl_convnext_large_224_ft_all",
+  "val_no_tta": {
+    "accuracy": 0.7655761617003543,
+    "macro_f1": 0.7338137172888399,
+    "top5": 0.8569493644509273,
+    "acc_unflagged": 0.8349051244176798,
+    "f1_unflagged": 0.8144931371447603
+  },
+  "val_with_tta": {
+    "accuracy": 0.7669306105438634,
+    "macro_f1": 0.7346763527176668,
+    "top5": 0.8588247551573245,
+    "acc_unflagged": 0.8363822292921259,
+    "f1_unflagged": 0.8156597366904265
+  },
+  "use_tta": true,
+  "delta_f1_unflagged": 0.00117
+}

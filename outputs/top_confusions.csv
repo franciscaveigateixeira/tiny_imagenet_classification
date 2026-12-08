@@ -1,0 +1,31 @@
+true_class,predicted_as,errors,share_of_true
+tabby,Egyptian cat,31,0.2980769230769231
+Egyptian cat,tabby,18,0.17142857142857143
+tailed frog,bullfrog,14,0.13861386138613863
+pop bottle,beer bottle,11,0.16176470588235295
+water jug,teapot,9,0.08490566037735849
+fly,bee,8,0.07692307692307693
+sports car,convertible,8,0.07547169811320754
+American lobster,spiny lobster,8,0.11428571428571428
+beer bottle,pop bottle,6,0.057692307692307696
+plate,meat loaf,6,0.08450704225352113
+sea slug,spiny lobster,6,0.14634146341463414
+golden retriever,Labrador retriever,6,0.24
+cliff dwelling,cliff,5,0.21739130434782608
+police van,moving van,5,0.07246376811594203
+bullfrog,tailed frog,5,0.04672897196261682
+orange,lemon,5,0.047619047619047616
+teapot,water jug,5,0.04854368932038835
+altar,organ,5,0.046296296296296294
+convertible,sports car,5,0.11363636363636363
+seashore,lakeside,4,0.09523809523809523
+ice cream,plate,4,0.05714285714285714
+coral reef,brain coral,4,0.057971014492753624
+mashed potato,plate,4,0.16666666666666666
+brain coral,coral reef,4,0.057971014492753624
+cliff,beacon,4,0.037383177570093455
+slug,sea cucumber,4,0.05970149253731343
+bikini,swimming trunks,4,0.09523809523809523
+sea slug,sea cucumber,4,0.0975609756097561
+lemon,orange,4,0.037037037037037035
+limousine,beach wagon,4,0.0975609756097561

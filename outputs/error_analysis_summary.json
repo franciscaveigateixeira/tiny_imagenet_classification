@@ -1,0 +1,42 @@
+{
+  "final_model": "12c_tl_convnext_large_224_ft_all",
+  "use_tta": true,
+  "total_test": 11998,
+  "total_errors": 2766,
+  "pct_errors_in_top5": 0.4017,
+  "top20_confusions_share_of_errors": 0.0615,
+  "spearman_f1_vs_train_images": 0.5901,
+  "spearman_f1_vs_suspect_rate": -0.5242,
+  "n_test_suspect": 975,
+  "suspect_pred_given": 0.0021,
+  "suspect_pred_block": 0.8205,
+  "n_errors_matching_block_class": 800,
+  "share_errors_matching_block_class": 0.2892,
+  "measured_test_acc": 0.7695,
+  "block_adjusted_test_acc": 0.8361,
+  "suspect_share_in_top24_confident_errors": 0.9167,
+  "tier_breakdown": {
+    "small": {
+      "test_images": 1199,
+      "accuracy": 0.598,
+      "macro_f1": 0.7293
+    },
+    "medium-low": {
+      "test_images": 2095,
+      "accuracy": 0.6974,
+      "macro_f1": 0.797
+    },
+    "medium-high": {
+      "test_images": 3461,
+      "accuracy": 0.785,
+      "macro_f1": 0.8481
+    },
+    "large": {
+      "test_images": 5243,
+      "accuracy": 0.8272,
+      "macro_f1": 0.8672
+    }
+  },
+  "mean_conf_correct": 0.9285,
+  "mean_conf_wrong": 0.6762
+}

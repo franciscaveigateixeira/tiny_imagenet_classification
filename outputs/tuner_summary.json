@@ -1,0 +1,24 @@
+{
+  "hyperband_trials": 23,
+  "hyperband_minutes": 0.0,
+  "hyperband_best": {
+    "filters": "32-64-128-256",
+    "convs_per_block": 2,
+    "dense_units": 256,
+    "dropout": 0.30000000000000004,
+    "l1": 1e-05,
+    "l2": 1e-05,
+    "learning_rate": 0.0003977940362722692
+  },
+  "random_trials": 10,
+  "random_minutes": 0.0,
+  "random_best": {
+    "filters": "64-128-256-512",
+    "convs_per_block": 1,
+    "dense_units": 512,
+    "dropout": 0.1,
+    "l1": 0.0,
+    "l2": 0.0,
+    "learning_rate": 0.0004795034123488855
+  }
+}
